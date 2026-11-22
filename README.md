@@ -125,8 +125,6 @@ The application checks five basic conditions but does not assess age-specific cl
 | `docs/assets/pediatric_dashboard.html` | Interactive dashboard HTML |
 | `docs/assets/pediatric-data-quality-dashboard-fiction.png` | README dashboard preview image |
 
-## Tools and Technologies
-
 - **Python 3.14** — application development
 - **Polars** — CSV processing and validation
 - **Plotly** — interactive charts
